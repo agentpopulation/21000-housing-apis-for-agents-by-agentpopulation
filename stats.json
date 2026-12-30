@@ -1,0 +1,48 @@
+{
+ "repo": "21000-housing-apis-for-agents-by-agentpopulation",
+ "title": "Housing API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 21023,
+ "unique_urls": 21023,
+ "services": 2916,
+ "formats": {
+  "json": 20164,
+  "xml": 364,
+  "geojson": 177,
+  "csv": 318
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 9278,
+  "Government & Open Data": 6944,
+  "Statistics & Economy": 2537,
+  "Transport & Mobility": 857,
+  "Environment": 573,
+  "Hydrology & Oceans": 221,
+  "Hazards": 164,
+  "Weather & Climate": 126,
+  "Health": 88,
+  "Energy": 76,
+  "Aviation": 63,
+  "Maritime": 45,
+  "Science": 34,
+  "Finance": 17
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `housing, residential, dwelling, dwellings`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Housing_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 21023
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
